@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>{{ .Title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ .Params.redirect_to }}">
+  <meta http-equiv="refresh" content="0; url={{ .Params.redirect_to }}">
+  <script>location.replace({{ .Params.redirect_to }});</script>
+</head>
+<body data-pagefind-ignore="all">
+  <p>This page has moved to <a href="{{ .Params.redirect_to }}">{{ .Params.redirect_to }}</a>.</p>
+</body>
+</html>

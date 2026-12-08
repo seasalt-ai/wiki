@@ -14,7 +14,7 @@
 
 [[main]]
   name = "SeaVoice"
-  url = "/seavoice/discord/discord-bot/"
+  url = "/en/seavoice/"
   weight = 25
 
 [[main]]
